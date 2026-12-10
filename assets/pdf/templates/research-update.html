@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>〔项目与汇报周期〕</title>
+<style>
+@page {
+  size: A4;
+  margin: 20mm 20mm 22mm;
+  @bottom-right { content: counter(page) " / " counter(pages); font: 9pt sans-serif; color: #475569 }
+}
+* { box-sizing: border-box }
+body { margin: 0; color: #23313b; font: 11pt/1.65 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; overflow-wrap: anywhere }
+header { border-top: 3pt solid var(--accent); padding-top: 4mm }
+.meta, caption, footer { color: #475569; font-size: 9.5pt }
+h1 { margin: 3mm 0; font-size: 24pt; line-height: 1.3 }
+h2, caption { break-after: avoid }
+h2 { margin: 7mm 0 2mm; color: var(--accent); font-size: 14pt }
+p { margin: 1mm 0; orphans: 3; widows: 3 }
+table { border-collapse: collapse; width: 100%; font-size: 10pt; font-variant-numeric: tabular-nums }
+caption { text-align: left; padding-bottom: 2mm }
+thead { display: table-header-group; border-block: 1pt solid var(--accent) }
+th, td { text-align: left; vertical-align: top; padding: 2.5mm 2mm; border-bottom: .5pt solid #bec9cf }
+tr { break-inside: avoid }
+footer { border-top: .6pt solid #bec9cf; margin-top: 7mm; padding-top: 2mm }
+:root { --accent: #79492f }
+.decision { margin: 5mm 0; border-block: 1pt solid var(--accent); padding: 3mm 0 }
+.decision h2 { margin: 0 0 1mm; font-size: 11pt }
+dl { margin: 0 }
+dt { margin-top: 3mm; font-weight: bold; break-after: avoid }
+dd { margin: 0; padding-left: 4mm; border-left: 1pt solid #cabbb0 }
+</style>
+</head>
+<body>
+<header>
+  <div class="meta">组会进展 · 〔汇报人与日期〕</div>
+  <h1>〔项目与汇报周期〕</h1>
+</header>
+<section class="decision">
+  <h2>本次需讨论</h2>
+  <p>〔需要团队决定的问题、备选方向及决策期限〕</p>
+</section>
+<h2>本期进展</h2>
+<dl>
+  <dt>〔已完成的里程碑〕</dt>
+  <dd>〔交付物、可核对的证据及其对目标的影响〕</dd>
+  <dt>〔尚未解决的问题〕</dt>
+  <dd>〔阻碍、影响范围及需要的支持〕</dd>
+</dl>
+<h2>下期行动</h2>
+<table>
+  <caption>〔下一次检查时间〕</caption>
+  <thead><tr><th scope="col">行动</th><th scope="col">负责人</th><th scope="col">期限</th><th scope="col">完成标准</th></tr></thead>
+  <tbody><tr><th scope="row">〔下一步任务〕</th><td>〔负责人〕</td><td>〔截止日期〕</td><td>〔可核验的交付物〕</td></tr></tbody>
+</table>
+<footer><strong>关联材料</strong>　〔本期报告、数据或会议记录的位置〕</footer>
+</body>
+</html>

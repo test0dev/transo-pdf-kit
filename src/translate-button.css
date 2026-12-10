@@ -1,0 +1,86 @@
+.transo-pdf-translate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-sizing: border-box;
+  min-inline-size: 28px;
+  min-block-size: 24px;
+  padding: 2px 7px;
+  border: 0.5px solid var(--dsw-alias-border-l4);
+  border-radius: var(--dsw-radius-sm);
+  background: transparent;
+  color: var(--dsw-alias-label-primary);
+  font: 500 12px/16px var(--dsw-font-family, system-ui);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.transo-pdf-translate svg {
+  flex: none;
+  color: var(--dsw-alias-label-secondary);
+}
+
+.transo-pdf-translate span,
+.transo-pdf-translate-error {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.transo-pdf-translate:focus-visible {
+  outline: var(--dsw-focus-ring-width, 2px) solid var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary));
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .transo-pdf-translate[aria-disabled="false"]:hover {
+    background: var(--dsw-alias-interactive-bg-hover);
+  }
+}
+
+.transo-pdf-translate[aria-disabled="false"]:active {
+  background: var(--dsw-alias-interactive-bg-active);
+}
+
+.transo-pdf-translate[aria-disabled="true"] {
+  color: var(--dsw-alias-label-secondary);
+  cursor: default;
+}
+
+.transo-pdf-translate[data-state="sent"] svg {
+  color: var(--dsw-alias-state-success-primary);
+}
+
+.transo-pdf-translate[data-state="retry"] svg,
+.transo-pdf-translate-error {
+  color: var(--dsw-alias-state-error-primary);
+}
+
+.transo-pdf-translate-error {
+  max-inline-size: 12ch;
+  font: 12px/16px var(--dsw-font-family, system-ui);
+}
+
+.transo-pdf-translate-status {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .transo-pdf-translate[data-state="sending"] svg {
+    animation: transo-pdf-spin 1s linear infinite;
+  }
+}
+
+@keyframes transo-pdf-spin { to { transform: rotate(1turn); } }
+
+.transo-pdf-translate[data-state="partial"] {
+  color: var(--dsw-alias-state-warn-label, #78501b);
+  background: var(--dsw-alias-state-warn-tertiary, #fff5e3);
+  border-color: color-mix(in srgb, currentColor 20%, transparent);
+}
+.transo-pdf-translate[data-state="partial"] svg { color: inherit; }

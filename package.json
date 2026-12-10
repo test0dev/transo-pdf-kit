@@ -1,0 +1,80 @@
+{
+  "name": "@transo/transo-pdf-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Transo",
+  "description": "Research PDF tools and bilingual citation reader for Transo DSH",
+  "homepage": "https://github.com/test0dev/transo-pdf-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/test0dev/transo-pdf-kit"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.33.4",
+  "icon": "./icon.svg",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./locale/*": "./locale/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "!**/__pycache__/**",
+    "assets",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "scripts/build-client.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "manifestVersion": 1,
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
+      ]
+    }
+  },
+  "scripts": {
+    "hooks": "node scripts/setup-hooks.mjs",
+    "build": "node scripts/build-client.js",
+    "typecheck": "node --check src/index.js && node --check lib/index.js",
+    "test": "node --test tests/*.test.js",
+    "verify": "node scripts/verify-plugin.mjs"
+  },
+  "engines": {
+    "node": ">=24.9",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/libreoffice-kit": "0.2.3",
+    "@llamaindex/liteparse": "2.22.0",
+    "fflate": "0.8.2",
+    "pdf-lib": "1.17.1",
+    "playwright-core": "1.61.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pdfjs-dist": "^6.3.289",
+    "react": "^18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

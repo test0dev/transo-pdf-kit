@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>〔实验名称〕</title>
+<style>
+@page {
+  size: A4; margin: 18mm 20mm 20mm;
+  @bottom-right { content: counter(page) " / " counter(pages); font: 9pt sans-serif; color: #45605a }
+}
+* { box-sizing: border-box }
+body { margin: 0; color: #203530; font: 11pt/1.6 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; overflow-wrap: anywhere }
+header { border-top: 2.5pt solid #236250; padding-top: 3mm }
+.meta, caption { color: #465e54; font-size: 9.5pt }
+h1 { margin: 2mm 0; font-size: 23pt; line-height: 1.3 }
+h2 { margin: 5mm 0 1.5mm; color: #285949; font-size: 14pt; break-after: avoid }
+p { margin: 1mm 0; orphans: 2; widows: 2 }
+.notice { border-left: 2pt solid #966225; background: #faf4e9; padding: 2mm 4mm; margin: 3mm 0 }
+table { width: 100%; border-collapse: collapse; font-size: 10pt }
+caption { text-align: left; margin-bottom: 1mm; break-after: avoid }
+thead { display: table-header-group; background: #eff4f1 }
+th, td { text-align: left; vertical-align: top; padding: 2mm; border-bottom: .6pt solid #becfc6 }
+tr, li { break-inside: avoid }
+ol { padding-left: 8mm; margin: 2mm 0 }
+ol li { margin-bottom: 2mm }
+li::marker { font-weight: bold; color: #285949 }
+.checklist { list-style: none; padding: 0; margin: 1mm 0 }
+.box { display: inline-block; width: 3.2mm; height: 3.2mm; border: 1pt solid #53685e; margin-right: 2mm }
+</style>
+</head>
+<body>
+<header>
+  <div class="meta">实验记录 · 〔日期与记录编号〕</div>
+  <h1>〔实验名称〕</h1>
+  <p>记录人　〔姓名或团队〕</p>
+</header>
+<h2>目的与条件</h2>
+<p>〔目的、对照与记录条件〕</p>
+<p class="notice"><strong>注意事项</strong>　〔适用于本次操作的注意事项及来源〕</p>
+<h2>材料与设备</h2>
+<table>
+  <caption>〔材料与设备清单名称〕</caption>
+  <thead><tr><th scope="col">名称</th><th scope="col">规格或标识</th><th scope="col">数量与单位</th></tr></thead>
+  <tbody><tr><th scope="row">〔名称〕</th><td>〔规格或批次〕</td><td>〔数量与单位〕</td></tr></tbody>
+</table>
+<h2>步骤与观察</h2>
+<ol>
+  <li><strong>〔操作名称〕</strong><p>〔操作与记录条件〕</p><p>观察　〔对应的读数、时间或异常〕</p></li>
+</ol>
+<h2>结果与偏差</h2>
+<p>〔主要结果、与预期的偏差及对结论的影响〕</p>
+<h2>归档核对</h2>
+<ul class="checklist">
+  <li><span class="box" aria-hidden="true"></span>核对记录中的单位与原始读数</li>
+  <li><span class="box" aria-hidden="true"></span>关联原始记录　〔数据或记录位置〕</li>
+</ul>
+</body>
+</html>

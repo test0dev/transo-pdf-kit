@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>双语精读 · Transo</title><link rel="stylesheet" href="/reader.css">
+<header class="mast"><span class="brand"><i aria-hidden="true">T</i> Transo</span><span>／　双语精读</span><small>本地原型</small></header>
+<main>
+<section class="desk" aria-label="PDF 阅读器">
+<header class="title"><div><small>阅读文档</small><h1>日落后的森林</h1><span lang="en">Forests after dusk.pdf</span></div><button id="chatToggle">阅读对话</button></header>
+<nav aria-label="阅读工具"><div class="seg"><button data-mode="flow">逐段</button><button data-mode="both">对照</button><button data-mode="en">原文</button><button data-mode="zh">译文</button></div><div><button id="prev" aria-label="上一页">‹</button> <span id="count"></span> <button id="next" aria-label="下一页">›</button></div></nav>
+<div class="scroll" id="scroll"><div class="papers" id="papers"></div></div>
+</section>
+<aside id="chat"><header class="chatHead"><strong>阅读对话</strong><small>本地示例回答</small><button id="close" aria-label="收起阅读对话">×</button></header>
+<div id="history" aria-live="polite"><div id="intro"><span class="quoteSign" aria-hidden="true">“</span><h2>从一段文字开始</h2><p>在原文或译文上划选文字，点「问这段」继续追问。</p><button id="demo">试问「温差是怎么算的？」 ↗</button></div></div>
+<form id="form"><div id="draft"></div><label for="question">你的问题</label><textarea id="question" rows="2" placeholder="想了解文中的哪一点？"></textarea><button class="primary" type="submit">发送 ↑</button></form></aside></main>
+<div id="anchor" aria-hidden="true"></div><div popover="auto" id="tools" role="group" aria-label="选段操作"><div id="meaning" hidden aria-live="polite"></div><button id="lookup" hidden>查词</button><button id="translateParagraph" hidden>译本段</button><button id="ask" class="primary">问这段</button><button id="explain">解释</button><button id="copy">复制引用</button><button id="same">同页原文</button></div>
+<div id="status" role="status"></div>
+<div class="switcher" role="group" aria-label="切换原型方案"><button id="back" aria-label="上一方案">‹</button><span id="variantName"></span><button id="forward" aria-label="下一方案">›</button></div>
+<script type="module" src="/reader.mjs"></script></html>

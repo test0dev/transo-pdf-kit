@@ -1,0 +1,3 @@
+- insert:
+    - id: transo-pdf-kit
+      name: '@transo/transo-pdf-kit'

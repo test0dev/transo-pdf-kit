@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+.venv-babeldoc/
+.DS_Store
+*.log
+*.tsbuildinfo
+coverage/
+.env
+.env.*
+
+# IMPORTANT: Never ignore lib/
+# DSH installs Git plugins directly from commits and requires prebuilt lib/index.js (and lib/client.js).
